@@ -8,25 +8,44 @@
     "tools": [
       "Docker",
       "Docker Compose",
-      "AWS EC2",
       "GitHub Actions CI/CD",
+      "Git",
+      "AWS EC2",
+      "AWS S3",
+      "GCP",
       "Vercel"
     ]
   },
   {
     "title": "Programming",
-    "tools": ["Python", "C", "C++", "Java", "Assembly (ARMv7)", "SuperCollider"]
+    "tools": [
+      "Python",
+      "C",
+      "C++",
+      "Java",
+      "SQL",
+      "Redis",
+      "gRPC",
+      "Assembly (ARMv7)",
+      "SuperCollider"
+    ]
   },
   {
     "title": "Web development",
     "tools": [
       "JavaScript/TypeScript",
+      "Node.js/Bun",
       "SvelteKit",
+      "React/Next.js",
       "TailwindCSS",
       "expressJS",
       "Flask",
       "Django"
     ]
+  },
+  {
+    "title": "Currently Learning",
+    "tools": ["Terraform", "Ansible", "Infrastructure as Code (IaC)"]
   },
   {
     "title": "Simulation & Design",

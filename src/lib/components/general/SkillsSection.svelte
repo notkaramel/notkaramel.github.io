@@ -14,7 +14,7 @@
           {skill.title}
         </span>
         <span
-          class="text-xs font-artistic text-primary-content/60"
+          class="text-xs text-primary-content/60"
           aria-hidden="true"
         >
           {isYellow ? "♪" : "✦"}

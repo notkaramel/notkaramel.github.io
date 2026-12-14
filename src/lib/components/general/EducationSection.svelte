@@ -13,7 +13,7 @@
           <h3 class="text-xl font-extrabold text-primary-content pt-1">
             {eduItem.degree}
           </h3>
-          <p class="text-sm font-artistic text-primary-content/80">
+          <p class="text-sm text-primary-content/80">
             {eduItem.school}
           </p>
         </div>

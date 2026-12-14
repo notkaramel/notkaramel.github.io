@@ -20,6 +20,18 @@
         {#each pub.details as detail}
           <li class="leading-relaxed text-primary-content/90">{detail}</li>
         {/each}
+        {#if pub.doi || pub.url}
+          <li class="leading-relaxed text-primary-content/90">
+            <a
+              href={pub.url ?? `https://doi.org/${pub.doi}`}
+              target="_blank"
+              rel="noreferrer"
+              class="underline decoration-2 underline-offset-2 font-semibold hover:opacity-80"
+            >
+              {pub.doi ? `DOI: ${pub.doi}` : pub.url}
+            </a>
+          </li>
+        {/if}
       </ul>
     </Dropdown>
   {/each}

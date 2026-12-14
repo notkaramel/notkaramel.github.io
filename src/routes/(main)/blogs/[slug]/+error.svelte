@@ -9,7 +9,7 @@
       >404 · Missing Note</span
     >
     <h1 class="text-3xl font-extrabold text-primary-content">Blog not found</h1>
-    <p class="text-sm font-artistic text-primary-content/80">
+    <p class="text-sm text-primary-content/80">
       The blog "{slug}" could not be found in the studio archive.
     </p>
     <div class="pt-2">

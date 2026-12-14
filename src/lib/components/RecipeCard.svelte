@@ -66,7 +66,7 @@
       {/if}
 
       <div
-        class="pt-2 border-t-2 border-dashed border-[var(--neo-ink)]/20 flex flex-wrap gap-3 text-xs font-artistic text-primary-content/75"
+        class="pt-2 border-t-2 border-dashed border-[var(--neo-ink)]/20 flex flex-wrap gap-3 text-xs text-primary-content/75"
       >
         {#if published}
           <span>Published {published}</span>

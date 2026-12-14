@@ -1,5 +1,14 @@
 [
   {
+    "jobTitle": "Software Developer",
+    "workplace": "AIRL Technologies Inc.",
+    "time": "Jul 2026 - Present",
+    "location": "Remote",
+    "description": [
+      "Contribute to the ongoing development and maintenance of the MineDash™ software platform."
+    ]
+  },
+  {
     "jobTitle": "Course Assistant - ECSE 250: Fundamentals of Software Development",
     "workplace": "McGill University",
     "time": "Jan 2026 - Present",
@@ -31,6 +40,16 @@
     ]
   },
   {
+    "jobTitle": "Vice President, Technical Development",
+    "workplace": "Electrical, Computer & Software Engineering Students' Society (ECSESS), McGill University",
+    "time": "May 2024 - Apr 2026",
+    "location": "Montreal, Quebec",
+    "description": [
+      "Delivered hands-on technical workshops on Docker, software architecture, web development, and embedded systems.",
+      "Interim Technical Director of The Factory (engineering hardware makerspace); Chair/President of IEEE McGill; Co-organized McGill's Code.Jam() hackathon."
+    ]
+  },
+  {
     "jobTitle": "Course Assistant - ECSE 321: Introduction to Software Engineering",
     "workplace": "McGill University",
     "time": "Jan 2024 - Apr 2024",
@@ -47,7 +66,8 @@
     "location": "Portugal (Remote)",
     "description": [
       "Implemented and deployed the Plainchant Analyser for MEI Neumes web interface to search and analyze a historical chant corpus from the Portuguese Early Music (PEM) database.",
-      "Worked in an interdisciplinary team composed of historical musicologists, music technology and computer science experts."
+      "Worked in an interdisciplinary team composed of historical musicologists, music technology and computer science experts.",
+      "First-authored and presented a peer-reviewed paper at the Music Encoding Conference 2025 (DOI: 10.17613/rvq80-th903). Co-authoring a book on digital applications for historical music research."
     ]
   },
   {

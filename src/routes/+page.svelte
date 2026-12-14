@@ -23,42 +23,36 @@
       id: "projects",
       num: "01",
       label: "Creations",
-      subtitle: "playful software, music tech & experiments",
       svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="size-4 shrink-0"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>`,
     },
     {
       id: "skills",
       num: "02",
       label: "Toolkit",
-      subtitle: "instruments, languages & tinkering gear",
       svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="size-4 shrink-0"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.93 4.93l2.12 2.12M16.95 16.95l2.12 2.12M2 12h3M19 12h3M4.93 19.07l2.12-2.12M16.95 7.05l2.12-2.12"/></svg>`,
     },
     {
       id: "experience",
       num: "03",
-      label: "Journey",
-      subtitle: "labs, musicology teams & engineering",
+      label: "Work Experience",
       svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="size-4 shrink-0"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>`,
     },
     {
       id: "publications",
       num: "04",
-      label: "Papers",
-      subtitle: "music encoding & digital soundscapes",
+      label: "Publications",
       svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="size-4 shrink-0"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>`,
     },
     {
       id: "education",
       num: "05",
       label: "Studies",
-      subtitle: "electrical engineering & music tech",
       svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="size-4 shrink-0"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>`,
     },
     {
       id: "workshops",
       num: "06",
       label: "Workshops",
-      subtitle: "sharing early music & sound tools",
       svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="size-4 shrink-0"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>`,
     },
   ];
@@ -129,8 +123,8 @@
 </script>
 
 <SearchEngineOp
-  title="Antoine Phan · Musician & Creative Technologist"
-  description="Dreamy studio, music transcriptions, creative tech experiments, blogs & recipes by Antoine (@notkaramel)."
+  title="Antoine Phan"
+  description="Personal website, portfolio, blog, wiki, and recipes by Antoine Phan (@notkaramel)."
   canonical="https://antoinephan.com"
 />
 
@@ -260,17 +254,6 @@
 
         <!-- Bio & Musical Controls -->
         <div class="flex-1 text-center lg:text-left space-y-4">
-          <div
-            class="flex flex-wrap items-center justify-center lg:justify-start gap-2"
-          >
-            <span class="neo-pill neo-pill-blue px-3 py-1 text-xs">
-              ♪ Musician &amp; Sound Tinkerer
-            </span>
-            <span class="neo-pill neo-pill-yellow px-3 py-1 text-xs">
-              ✦ Creative Technologist
-            </span>
-          </div>
-
           <h1
             class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-primary-content tracking-tight leading-tight text-balance"
           >
@@ -283,11 +266,11 @@
             Arranging melodies, dreaming up playful software, and wandering
             between
             <span
-              class="font-artistic underline decoration-2 decoration-[var(--neo-blue)] underline-offset-4"
+              class="underline decoration-2 decoration-[var(--neo-blue)] underline-offset-4"
               >music technology</span
             >, Linux &amp;
             <code
-              class="font-mono text-xs sm:text-sm px-2 py-0.5 rounded-lg border-2 border-[var(--neo-ink)] bg-[var(--neo-yellow)] text-[var(--neo-ink-on-pastel)] font-bold"
+              class="text-xs sm:text-sm px-2 py-0.5 rounded-lg border-2 border-[var(--neo-ink)] bg-[var(--neo-yellow)] text-[var(--neo-ink-on-pastel)] font-bold"
               >Neovim</code
             >, split keyboards, cats, and warm homemade bread&nbsp;🍞
           </p>
@@ -352,21 +335,7 @@
     <div class="grid grid-cols-1 lg:grid-cols-[240px_1fr] gap-8 lg:gap-10">
       <!-- Sidebar / Pill Switcher -->
       <aside class="lg:sticky lg:top-24 lg:self-start">
-        <div class="neo-card p-4 space-y-3">
-          <div class="flex items-center justify-between px-1">
-            <p
-              class="text-xs font-extrabold tracking-[0.18em] uppercase text-primary-content/70"
-            >
-              Studio Index
-            </p>
-            <span
-              class="text-xs font-artistic text-primary-content/60"
-              aria-hidden="true"
-            >
-              ♩
-            </span>
-          </div>
-
+        <div class="neo-card p-4">
           <nav
             class="flex flex-wrap lg:flex-col gap-2"
             aria-label="Portfolio chapters"
@@ -382,7 +351,7 @@
                   ? 'border-[var(--neo-ink)] bg-[var(--neo-yellow)] text-[var(--neo-ink-on-pastel)] shadow-[3px_3px_0px_var(--neo-ink)] -translate-x-[1px] -translate-y-[1px]'
                   : 'border-transparent text-primary-content/80 hover:border-[var(--neo-ink)] hover:bg-[var(--neo-blue-soft)] hover:text-primary-content hover:shadow-[2px_2px_0px_var(--neo-ink)]'}"
               >
-                <span class="text-[11px] font-mono opacity-65 shrink-0">
+                <span class="text-[11px] opacity-65 shrink-0">
                   {item.num}
                 </span>
                 <span class="shrink-0" aria-hidden="true">
@@ -420,13 +389,6 @@
               {@html activeSection.svg}
             </span>
             <div>
-              <div class="flex items-center gap-2">
-                <span
-                  class="text-xs font-mono font-bold text-primary-content/65"
-                >
-                  CHAPTER {activeSection.num}
-                </span>
-              </div>
               <h2
                 class="text-2xl sm:text-3xl font-extrabold text-primary-content tracking-tight"
               >
@@ -434,10 +396,6 @@
               </h2>
             </div>
           </div>
-
-          <p class="text-sm font-artistic text-primary-content/80">
-            ~ {activeSection.subtitle}
-          </p>
         </div>
 
         <!-- Fluid Transitioning Chapter Content -->

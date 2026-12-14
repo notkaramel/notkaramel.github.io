@@ -6,8 +6,8 @@
 </script>
 
 <SearchEngineOp
-  title="Music & Art · Antoine"
-  description="A creative gallery of music transcriptions, soundscapes, photography, and artistic explorations by Antoine @notkaramel."
+  title="Music – Antoine Phan"
+  description="Sheet music transcriptions and arrangements by Antoine (@notkaramel)."
   canonical="https://antoinephan.com/music"
 />
 
@@ -28,7 +28,7 @@
           >
             Music Room
           </h1>
-          <p class="text-base font-artistic text-primary-content/85 max-w-xl">
+          <p class="text-base text-primary-content/85 max-w-xl">
             Sheet music transcriptions, melodic arrangements, and quiet
             late-night harmonies.
           </p>
@@ -44,7 +44,7 @@
         <span class="neo-pill neo-pill-blue px-3.5 py-1 text-xs">
           ♫ Transcribed Scores ({transcripts.length})
         </span>
-        <span class="text-xs font-artistic text-primary-content/70">
+        <span class="text-xs text-primary-content/70">
           press play inside any sheet below
         </span>
       </div>
@@ -71,7 +71,7 @@
       <h2 class="text-2xl font-extrabold text-primary-content">
         Photography Gallery
       </h2>
-      <p class="text-sm font-artistic text-primary-content/80 max-w-md mx-auto">
+      <p class="text-sm text-primary-content/80 max-w-md mx-auto">
         Developing snapshots, pastel skies, and quiet street frames — arriving
         in the studio soon.
       </p>

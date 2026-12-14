@@ -36,7 +36,7 @@
       <h1 class="text-3xl font-extrabold text-primary-content tracking-tight">
         Blog &amp; Daydreams
       </h1>
-      <p class="text-sm font-artistic text-primary-content/80 mt-1">
+      <p class="text-sm text-primary-content/80 mt-1">
         Thoughts, travel sketches, Linux notes, and lingering melodies.
       </p>
     </div>

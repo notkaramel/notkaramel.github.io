@@ -50,7 +50,7 @@
 
         {#if data.description}
           <p
-            class="text-base font-artistic text-primary-content/85 max-w-2xl mx-auto"
+            class="text-base text-primary-content/85 max-w-2xl mx-auto"
           >
             {data.description}
           </p>

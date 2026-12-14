@@ -50,7 +50,7 @@
           >
             Wiki &amp; Tech Sketchbook
           </h1>
-          <p class="text-sm font-artistic text-primary-content/80 mt-1">
+          <p class="text-sm text-primary-content/80 mt-1">
             Arch Linux setups, audio servers, notes, and tinkering
             documentation.
           </p>
@@ -92,7 +92,7 @@
         <p class="text-primary-content text-lg font-bold">
           No wiki pages match your search.
         </p>
-        <p class="text-sm font-artistic text-primary-content/75">
+        <p class="text-sm text-primary-content/75">
           Try another keyword.
         </p>
       </div>

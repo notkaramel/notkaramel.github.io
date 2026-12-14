@@ -13,11 +13,11 @@
       "Location: London, United Kingdom.",
       "Time: June 27-29, 2024"
     ],
-    "url": null,
-    "doi": null
+    "url": "https://doi.org/10.17613/rvq80-th903",
+    "doi": "10.17613/rvq80-th903"
   },
   {
-    "type": "Confernece Paper",
+    "type": "Conference Paper",
     "title": "Enhancing Musicological Analysis through Digital Tools",
     "authors": ["Martha Thomae", "Antoine Phan", "Elsa De Luca"],
     "details": [
@@ -29,7 +29,7 @@
     "doi": null
   },
   {
-    "type": "Confernece Paper",
+    "type": "Conference Paper",
     "title": "Music Retrieval Tools (OMR and music analysis).",
     "authors": ["Elsa De Luca", "Martha Thomae", "Antoine Phan"],
     "details": [

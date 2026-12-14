@@ -11,7 +11,7 @@
     <h1 class="text-3xl font-extrabold text-primary-content">
       Wiki page not found
     </h1>
-    <p class="text-sm font-artistic text-primary-content/80">
+    <p class="text-sm text-primary-content/80">
       The wiki page "{slug}" could not be found.
     </p>
     <div class="pt-2">

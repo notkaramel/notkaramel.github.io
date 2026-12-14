@@ -11,7 +11,7 @@
     <h1 class="text-3xl font-extrabold text-primary-content">
       Recipe not found
     </h1>
-    <p class="text-sm font-artistic text-primary-content/80">
+    <p class="text-sm text-primary-content/80">
       The recipe "{slug}" could not be found in the kitchen notebook.
     </p>
     <div class="pt-2">

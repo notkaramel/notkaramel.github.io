@@ -15,7 +15,7 @@
       <p class="text-primary-content text-lg font-bold">
         No blog notes match your filters ♪
       </p>
-      <p class="text-sm font-artistic text-primary-content/75">
+      <p class="text-sm text-primary-content/75">
         Try adjusting your search or clearing topic pills above.
       </p>
     </div>

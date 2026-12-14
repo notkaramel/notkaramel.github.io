@@ -35,7 +35,7 @@
     <div class="flex flex-col gap-1">
       <span class="text-base leading-snug">{title}</span>
       {#if subtitle}
-        <span class="text-xs font-medium text-primary-content/75 font-artistic">
+        <span class="text-xs font-medium text-primary-content/75">
           {subtitle}
         </span>
       {/if}

@@ -20,7 +20,7 @@
         <span class="neo-pill neo-pill-yellow px-3 py-1 text-xs">
           ✦ Currently Tinkering
         </span>
-        <span class="text-xs font-artistic text-primary-content/70">
+        <span class="text-xs text-primary-content/70">
           {activeProjects.length} active explorations
         </span>
       </div>
@@ -39,7 +39,7 @@
         <span class="neo-pill neo-pill-blue px-3 py-1 text-xs">
           ♫ Archive &amp; Past Works
         </span>
-        <span class="text-xs font-artistic text-primary-content/70">
+        <span class="text-xs text-primary-content/70">
           {previousProjects.length} completed pieces
         </span>
       </div>

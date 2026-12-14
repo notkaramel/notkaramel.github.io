@@ -47,7 +47,7 @@
         <h1 class="text-3xl font-extrabold text-primary-content tracking-tight">
           Cooking &amp; Warm Loaves
         </h1>
-        <p class="text-sm font-artistic text-primary-content/80 mt-1">
+        <p class="text-sm text-primary-content/80 mt-1">
           Bread experiments, cookies, and comforting kitchen rhythms.
         </p>
       </div>

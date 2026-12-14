@@ -93,7 +93,7 @@
       </div>
 
       <div
-        class="pt-2 border-t-2 border-dashed border-[var(--neo-ink)]/20 flex flex-wrap items-center gap-3 text-xs font-artistic text-primary-content/75"
+        class="pt-2 border-t-2 border-dashed border-[var(--neo-ink)]/20 flex flex-wrap items-center gap-3 text-xs text-primary-content/75"
       >
         {#if dateLines.length > 0}
           {#each dateLines as line (line)}

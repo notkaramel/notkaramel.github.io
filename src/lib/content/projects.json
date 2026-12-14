@@ -1,5 +1,15 @@
 [
   {
+    "title": "Multi-service Homelab",
+    "featured": true,
+    "shortDesc": "Self-hosted Linux server running containerized services (cloud storage, password manager, media streaming, photo sharing, and web applications) provisioned and managed with Docker Compose.",
+    "techStack": ["Linux", "Docker", "Docker Compose"],
+    "category": ["Homelab", "Personal Project"],
+    "github": "",
+    "link": "",
+    "status": "active"
+  },
+  {
     "title": "Mobile App for Robot Arm (Assistive Technology)",
     "featured": true,
     "shortDesc": "Capstone with Kinova Robotics Android app enabling limited-mobility users to control a 6-DOF Kinova Jaco Gen2 robotic arm via Raspberry Pi.",
@@ -8,7 +18,10 @@
       "CapacitorJS",
       "Android",
       "Raspberry Pi",
-      "gRPC"
+      "C++",
+      "Python",
+      "gRPC",
+      "Docker"
     ],
     "category": ["Capstone", "Assistive Technology"],
     "github": "",

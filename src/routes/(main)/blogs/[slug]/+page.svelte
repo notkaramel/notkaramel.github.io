@@ -54,7 +54,7 @@
 
         {#if data.description}
           <p
-            class="text-base font-artistic text-primary-content/85 max-w-2xl mx-auto"
+            class="text-base text-primary-content/85 max-w-2xl mx-auto"
           >
             {data.description}
           </p>
@@ -83,7 +83,7 @@
           <a href="/blogs" class="neo-btn neo-btn-yellow px-5 py-2 text-sm">
             ← Back to Blog
           </a>
-          <span class="text-xs font-artistic text-primary-content/65">
+          <span class="text-xs text-primary-content/65">
             thanks for reading ♪
           </span>
         </div>

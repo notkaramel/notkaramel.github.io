@@ -1,7 +1,7 @@
 <script>
   let {
-    title = "Page Title",
-    description = "A very long description of the webpage",
+    title = "Antoine Phan",
+    description = "Personal website and portfolio of Antoine Phan (@notkaramel).",
     canonical = "https://antoinephan.com",
   } = $props();
 </script>
